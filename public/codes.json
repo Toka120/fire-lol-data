@@ -1,0 +1,28 @@
+{
+ "payload": {
+  "v": 1,
+  "at": 1796336926700,
+  "codes": [
+   {
+    "id": "cd_9ccdcf6388",
+    "team": "bravo",
+    "role": "coach",
+    "scrypt": {
+     "salt": "e69fafa1f0b1515236d0a25ed06f404d",
+     "hash": "5f4f44ee18b6ecd8b557e005acdbe914527e8d5842f2e1b167bd9ed4c4a44e63"
+    },
+    "cles": {
+     "bravo": {
+      "salt": "f9a4a0e0cd577813ffaf150fe83a2f14",
+      "iv": "IEghU4E3XJYN6KxF",
+      "tag": "l79J+ropILH+vtJNPMPUwA==",
+      "data": "0HZgX6kJ9piWf1G7+4COq7nB2kDiANu5iDXinedFuyo="
+     }
+    },
+    "at": 1796336926445
+   }
+  ],
+  "revoked": []
+ },
+ "sig": "xyhp7IG9IxzJQWRRZbYpUP5whpU1atB1im0lHkCRddEzj8FRck53MVbkieZRVsM33XWXD_gOXe4H1b8doSeMYQ"
+}
