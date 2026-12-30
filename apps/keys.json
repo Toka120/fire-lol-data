@@ -1,8 +1,10 @@
 {
  "payload": {
   "v": 1,
-  "at": 1796335195543,
-  "revoked": [],
+  "at": 1798629049777,
+  "revoked": [
+   "dv_c6d3a230f3"
+  ],
   "issued": [
    {
     "id": "k_d2fdfed58f",
@@ -46,13 +48,7 @@
     "dev": "admin"
    }
   ],
-  "delegues": [
-   {
-    "id": "dv_c6d3a230f3",
-    "nom": "Toto",
-    "pub": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEAN4Wfuu8qJQLjk2lv3s26VuiBVuCQ5BFujcFrQs/tpZ30jXz4WCd9XWfgWJ7dqC5mapkC9LZ8Fd/54kQITAEtQ=="
-   }
-  ]
+  "delegues": []
  },
- "sig": "_s6wgjc_nSeJjOy9JomyAehl7gUef_4fftbGP3EF4AFuBWIgbc5ZMhXxoMUxTmNuAqHo6FsLWv_EbmNWfOCssA"
+ "sig": "zA3VKt_LPymODJ_PVpcARekyHA2uOkLOgsQ8l0uSA7s-D4jjqfTTI6uQMZMP1mEtvMSBAhNhsivfZFPxCPDMpw"
 }
