@@ -1,7 +1,7 @@
 {
  "payload": {
   "v": 1,
-  "at": 1798629049777,
+  "at": 1798757068645,
   "revoked": [
    "dv_c6d3a230f3"
   ],
@@ -46,9 +46,16 @@
     "apps": [],
     "at": 1796335195511,
     "dev": "admin"
+   },
+   {
+    "id": "dv_5f8701ceb3",
+    "who": "Baphomet",
+    "apps": [],
+    "at": 1798757068618,
+    "dev": "dev"
    }
   ],
   "delegues": []
  },
- "sig": "zA3VKt_LPymODJ_PVpcARekyHA2uOkLOgsQ8l0uSA7s-D4jjqfTTI6uQMZMP1mEtvMSBAhNhsivfZFPxCPDMpw"
+ "sig": "9B2q_hKjsbbgsZTRN0E-3Iad3lHI9JtB8LiLFNKe_A5HUgEfmVAGkIqN-QPBnLm3NB85yGsR2atoj5z9g5inrg"
 }
